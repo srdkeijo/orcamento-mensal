@@ -1,4 +1,4 @@
-[# Orçamento Mensal
+# Orçamento Mensal
 
 Aplicação web estática para organizar receitas, despesas, transporte, aplicações financeiras e valores a receber.
 
@@ -25,10 +25,9 @@ Acesse [https://srdkeijo.github.io/orcamento-mensal/](https://srdkeijo.github.io
 
 O botão **Exportar PDF** abre a janela de impressão do navegador com todas as abas preparadas no mesmo documento. Selecione **Salvar como PDF** como destino. Por segurança, navegadores não permitem que uma página force o download silencioso de um PDF por meio de `Ctrl + P`; o usuário precisa confirmar o destino e o salvamento.
 
-Para começar novamente com os dados de demonstração, remova as chaves `orcamento-mensal-v1` e `orcamento-mensal-theme` do armazenamento local do site.
+Para começar novamente com os dados de demonstração, basta clicar no botão "Apagar dados"
 
 ## Arquivos
 - `index.html`: aplicação completa (HTML, CSS e JavaScript).
 - `README.md`: documentação.
 - `.github/workflows/pages.yml`: publicação automatizada via GitHub Actions.
-](https://srdkeijo.github.io/orcamento-mensal/#share=%7B%22income%22%3A%5B%7B%22name%22%3A%22Sal%C3%A1rio%22%2C%22value%22%3A738%7D%5D%2C%22expenses%22%3A%5B%7B%22name%22%3A%22Transporte%22%2C%22value%22%3A0%7D%2C%7B%22name%22%3A%22Cr%C3%A9dito%20celular%22%2C%22value%22%3A20%7D%2C%7B%22name%22%3A%22Unimerda%22%2C%22value%22%3A178.5%7D%5D%2C%22installments%22%3A%5B%7B%22name%22%3A%22Celular%22%2C%22value%22%3A139.9%7D%5D%2C%22weeks%22%3A4%2C%22transport%22%3A%5B%7B%22time%22%3A%2207%3A00%22%2C%22days%22%3A%5B2%2C2%2C2%2C2%2C2%5D%7D%2C%7B%22time%22%3A%2214%3A00%22%2C%22days%22%3A%5B2%2C2%2C2%2C2%2C2%5D%7D%5D%2C%22investmentRate%22%3A56.5%2C%22main%22%3A%5B47.7%2C31.3%2C21%5D%2C%22wallet%22%3A%5B80%2C10%2C10%5D%2C%22walletNames%22%3A%5B%22Viagem%20Amsterd%C3%A3%22%2C%22Upgrade%20PC%22%2C%22Aposentadoria%22%5D%2C%22free%22%3A%5B85.5%2C4.5%2C10%5D%2C%22debtors%22%3A%5B%5D%7D)
