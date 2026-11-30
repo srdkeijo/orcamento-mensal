@@ -2902,3 +2902,107 @@ body {
     flex-shrink:0;
   }
 }
+
+/* Proporções fluidas das despesas: manter todos os campos na mesma linha no desktop */
+@media (min-width:761px) {
+  #budget .expense-row {
+    display:grid;
+    grid-template-columns:26px minmax(0,1.15fr) minmax(0,.72fr) minmax(0,1.65fr);
+    column-gap:clamp(5px,.7vw,10px);
+    align-items:end;
+  }
+
+  #budget .installment-row {
+    display:grid;
+    grid-template-columns:26px minmax(0,1.2fr) minmax(0,.78fr) minmax(0,.52fr) minmax(0,.58fr) minmax(0,1.55fr);
+    column-gap:clamp(4px,.55vw,8px);
+    align-items:end;
+  }
+
+  #budget .expense-row > .x,
+  #budget .installment-row > .x {
+    grid-column:1;
+    grid-row:1;
+    justify-self:center;
+    align-self:center;
+    margin:0;
+  }
+
+  #budget .expense-row > .field-control,
+  #budget .installment-row > .field-control,
+  #budget .expense-row > .due-field,
+  #budget .installment-row > .due-field {
+    grid-row:1;
+    min-width:0;
+    width:100%;
+    max-width:100%;
+  }
+
+  #budget .expense-row > .field-control:nth-of-type(1),
+  #budget .installment-row > .field-control:nth-of-type(1) { grid-column:2; }
+  #budget .expense-row > .field-control:nth-of-type(2),
+  #budget .installment-row > .field-control:nth-of-type(2) { grid-column:3; }
+  #budget .expense-row > .due-field { grid-column:4; }
+  #budget .installment-row > .field-control:nth-of-type(3) { grid-column:4; }
+  #budget .installment-row > .field-control:nth-of-type(4) { grid-column:5; }
+  #budget .installment-row > .due-field { grid-column:6; }
+
+  #budget .expense-row .field-control input,
+  #budget .installment-row .field-control input,
+  #budget .expense-row .field-control select,
+  #budget .installment-row .field-control select {
+    display:block;
+    width:100%;
+    min-width:0;
+    max-width:100%;
+    box-sizing:border-box;
+  }
+
+  #budget .due-field,
+  #budget .due-controls {
+    min-width:0;
+    max-width:100%;
+    width:100%;
+  }
+
+  #budget .due-controls {
+    display:flex;
+    flex-wrap:wrap;
+    align-items:center;
+    gap:4px clamp(4px,.45vw,7px);
+  }
+
+  #budget .date-pair {
+    display:flex;
+    flex:0 1 auto;
+    min-width:0;
+    max-width:100%;
+  }
+
+  #budget .date-pair select {
+    flex:0 1 48px;
+    min-width:0;
+    max-width:48px;
+  }
+
+  #budget .check-inline {
+    min-width:0;
+    max-width:100%;
+  }
+
+  #budget .due-status,
+  #budget .overdue-tag {
+    max-width:100%;
+    flex:0 1 auto;
+    white-space:normal;
+    overflow-wrap:anywhere;
+    text-align:center;
+  }
+
+  #budget .installment-row .field-control:nth-of-type(3) input,
+  #budget .installment-row .field-control:nth-of-type(4) input {
+    padding-left:2px;
+    padding-right:2px;
+    text-align:center;
+  }
+}
