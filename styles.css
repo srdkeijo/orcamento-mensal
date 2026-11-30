@@ -303,7 +303,8 @@ input[type="checkbox"] { accent-color: var(--app-green); }
 .arrears-paid { color: var(--app-green); font-weight: 700; }
 
 /* Formulários da aba Orçamento */
-#budget { min-width: 0; container-type: inline-size; }
+#budget { min-width: 0; }
+#budget .card { container-type: inline-size; }
 #budget .grid, #budget .installment-arrears-grid { align-items: stretch; }
 #budget .installment-arrears-grid { margin-top: var(--app-gap); }
 .rows { display: grid; min-width: 0; }
@@ -448,7 +449,7 @@ input[type="checkbox"] { accent-color: var(--app-green); }
 #debtors .debt input { min-width: 5rem; }
 
 /* O Orçamento responde à largura real do painel, não apenas à viewport. */
-@container (max-width: 1050px) {
+@container (max-width: 720px) {
   #budget .grid, #budget .installment-arrears-grid { --bs-gutter-y: 1rem; }
   #budget .budget-row { grid-template-columns: 1.5rem minmax(0, 1fr) minmax(0, .8fr); gap: .55rem; }
   #budget .income-row > .x { grid-column: 1; grid-row: 1; }
