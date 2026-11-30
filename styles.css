@@ -455,21 +455,21 @@ input[type="checkbox"] { accent-color: var(--app-green); }
   #budget .grid, #budget .installment-arrears-grid { --bs-gutter-y: 1rem; }
   #budget .installment-arrears-grid > .card { width: 100%; }
   #budget .budget-row { grid-template-columns: 1.5rem minmax(0, 1fr) minmax(0, .8fr); gap: .55rem; }
-  #budget .income-row > .field-control:nth-of-type(1) { grid-column: 2 / 4; }
-  #budget .income-row > .field-control:nth-of-type(2) { grid-column: 2; }
-  #budget .income-row > .field-control:nth-of-type(3) { grid-column: 3; }
-  #budget .income-row > .field-control:nth-of-type(4) { grid-column: 2 / 4; }
   #budget .income-row > .x { grid-column: 1; grid-row: 1; }
+  #budget .income-row > .field-control:nth-of-type(1) { grid-column: 2 / 4; grid-row: 1; }
+  #budget .income-row > .field-control:nth-of-type(2) { grid-column: 2; grid-row: 2; }
+  #budget .income-row > .field-control:nth-of-type(3) { grid-column: 3; grid-row: 2; }
+  #budget .income-row > .field-control:nth-of-type(4) { grid-column: 2 / 4; grid-row: 3; }
   #budget .expense-row > .field-control:nth-of-type(1),
-  #budget .installment-row > .field-control:nth-of-type(1) { grid-column: 2 / 4; }
+  #budget .installment-row > .field-control:nth-of-type(1) { grid-column: 2 / 4; grid-row: 1; }
   #budget .expense-row > .field-control:nth-of-type(2),
-  #budget .installment-row > .field-control:nth-of-type(2) { grid-column: 2 / 4; }
-  #budget .installment-row > .field-control:nth-of-type(3) { grid-column: 2; }
-  #budget .installment-row > .field-control:nth-of-type(4) { grid-column: 3; }
-  #budget .expense-row > .due-field, #budget .installment-row > .due-field,
-  #budget .expense-row > .status-field, #budget .installment-row > .status-field {
-    grid-column: 2 / 4;
-  }
+  #budget .installment-row > .field-control:nth-of-type(2) { grid-column: 2 / 4; grid-row: 2; }
+  #budget .installment-row > .field-control:nth-of-type(3) { grid-column: 2; grid-row: 3; }
+  #budget .installment-row > .field-control:nth-of-type(4) { grid-column: 3; grid-row: 3; }
+  #budget .expense-row > .due-field { grid-column: 2 / 4; grid-row: 3; }
+  #budget .expense-row > .status-field { grid-column: 2 / 4; grid-row: 4; }
+  #budget .installment-row > .due-field { grid-column: 2 / 4; grid-row: 4; }
+  #budget .installment-row > .status-field { grid-column: 2 / 4; grid-row: 5; }
   #budget .field-control label:not(.check-inline) { min-height: 0; justify-content: flex-start; text-align: left; }
   #budget .due-controls, #budget .status-tags { min-height: 2rem; }
 }
