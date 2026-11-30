@@ -20,9 +20,9 @@ Abra `index.html` em um navegador ou acesse o GitHub Pages. Navegue pelas abas e
 ## Publicar via GitHub Pages
 1. Envie os arquivos do projeto para a raiz da branch `main`.
 2. No GitHub, abra **Settings → Pages**.
-3. Em **Build and deployment**, escolha **Deploy from a branch**.
-4. Selecione `main` e `/(root)`, depois clique em **Save**.
-5. Aguarde a publicação em `https://srdkeijo.github.io/orcamento-mensal/`.
+3. Em **Build and deployment → Source**, selecione **GitHub Actions**.
+4. O workflow `.github/workflows/pages.yml` publicará o site automaticamente a cada push na branch `main`.
+5. Após a primeira execução bem-sucedida, acesse `https://srdkeijo.github.io/orcamento-mensal/`.
 
 ## Arquivos
 - `index.html`: aplicação completa (HTML, CSS e JavaScript).
