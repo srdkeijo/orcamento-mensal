@@ -28,14 +28,15 @@ O botão **Exportar PDF** abre a janela de impressão do navegador com todas as 
 Para começar novamente com os dados de demonstração, basta clicar no botão "Apagar dados"
 
 ## Arquivos
-- `index.html`: aplicação completa (HTML, CSS e JavaScript).
+- `index.html`: estrutura HTML e carregamento do Bootstrap 6.0 alpha e dos recursos locais.
+- `styles.css`: identidade visual, temas e ajustes responsivos sobre os componentes e utilitários do Bootstrap 6.0 alpha (carregado por CDN).
 - `README.md`: documentação.
 - `.github/workflows/pages.yml`: publicação automatizada via GitHub Actions.
 
 ## Estrutura do código
 - `index.html`: estrutura semântica da interface e carregamento dos recursos.
-- `styles.css`: estilos da aplicação, separados do HTML.
+- `styles.css`: camada visual própria, com variáveis de tema e regras específicas do orçamento; o layout responsivo, os formulários, botões e tabelas aproveitam o Bootstrap.
 - `app.js`: estado, persistência local, cálculos, renderização e interações, organizado por seções comentadas.
 - `.github/workflows/pages.yml`: publicação no GitHub Pages.
 
-A aplicação continua estática e não exige etapa de build. Para manter a compatibilidade com dados já salvos, a chave `orcamento-mensal-v2` e o formato de compartilhamento foram preservados.
+A aplicação continua estática e não exige etapa de build. O CSS do Bootstrap 6.0 alpha.2 é carregado por CDN, portanto a primeira carga da interface depende de conexão com a internet. Para manter a compatibilidade com dados já salvos, a chave `orcamento-mensal-v2` e o formato de compartilhamento foram preservados.
