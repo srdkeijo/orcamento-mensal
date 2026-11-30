@@ -62,7 +62,7 @@ a { color: var(--app-green); }
 /* Estrutura principal */
 .shell {
   display: grid;
-  grid-template-columns: clamp(210px, 18vw, 250px) minmax(0, 1fr);
+  grid-template-columns: clamp(210px, 15vw, 300px) minmax(0, 1fr);
   min-height: 100vh;
 }
 .side {
@@ -119,11 +119,11 @@ a { color: var(--app-green); }
   display: flex;
   flex-direction: column;
   width: 100%;
-  max-width: 1560px;
+  max-width: min(100%, 1920px);
   min-width: 0;
   min-height: 100vh;
   margin-inline: auto;
-  padding: 0 clamp(1rem, 2vw, 2rem) 1rem;
+  padding: 0 clamp(1rem, 2.2vw, 3rem) 1rem;
 }
 .top {
   display: flex;
@@ -447,11 +447,8 @@ input[type="checkbox"] { accent-color: var(--app-green); }
 #transport .intro .month { gap: .5rem; }
 #debtors .debt input { min-width: 5rem; }
 
-/* Responsividade — Bootstrap breakpoints com regras específicas do app */
-@media (max-width: 1199.98px) {
-  .shell { grid-template-columns: 190px minmax(0, 1fr); }
-  .main { padding-inline: 1rem; }
-  .metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+/* O Orçamento responde à largura real do painel, não apenas à viewport. */
+@container (max-width: 1050px) {
   #budget .grid, #budget .installment-arrears-grid { --bs-gutter-y: 1rem; }
   #budget .budget-row { grid-template-columns: 1.5rem minmax(0, 1fr) minmax(0, .8fr); gap: .55rem; }
   #budget .income-row > .x { grid-column: 1; grid-row: 1; }
@@ -471,6 +468,13 @@ input[type="checkbox"] { accent-color: var(--app-green); }
   #budget .installment-row > .status-field { grid-column: 2 / 4; grid-row: 5; }
   #budget .field-control label:not(.check-inline) { min-height: 0; justify-content: flex-start; text-align: left; }
   #budget .due-controls, #budget .status-tags { min-height: 2rem; }
+}
+/* Responsividade — Bootstrap breakpoints com regras específicas do app */
+@media (max-width: 1199.98px) {
+  .shell { grid-template-columns: 190px minmax(0, 1fr); }
+  .main { padding-inline: clamp(.85rem, 1.5vw, 1.25rem); }
+  .metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
 }
 @media (max-width: 991.98px) {
   .top { align-items: flex-start; flex-direction: column; justify-content: center; padding-block: 1rem; }
