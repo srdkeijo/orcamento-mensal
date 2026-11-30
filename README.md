@@ -31,3 +31,11 @@ Para começar novamente com os dados de demonstração, basta clicar no botão "
 - `index.html`: aplicação completa (HTML, CSS e JavaScript).
 - `README.md`: documentação.
 - `.github/workflows/pages.yml`: publicação automatizada via GitHub Actions.
+
+## Estrutura do código
+- `index.html`: estrutura semântica da interface e carregamento dos recursos.
+- `styles.css`: estilos da aplicação, separados do HTML.
+- `app.js`: estado, persistência local, cálculos, renderização e interações, organizado por seções comentadas.
+- `.github/workflows/pages.yml`: publicação no GitHub Pages.
+
+A aplicação continua estática e não exige etapa de build. Para manter a compatibilidade com dados já salvos, a chave `orcamento-mensal-v2` e o formato de compartilhamento foram preservados.
