@@ -3086,3 +3086,49 @@ body {
   #budget .expense-row > .status-field,
   #budget .installment-row > .status-field { grid-column:2; }
 }
+
+
+/* Correção: impedir que o campo de vencimento invada as colunas numéricas */
+@media (min-width:761px) {
+  #budget .expense-row > .field-control:nth-of-type(1) { grid-column:2; grid-row:1; }
+  #budget .expense-row > .field-control:nth-of-type(2) { grid-column:3; grid-row:1; }
+  #budget .expense-row > .due-field { grid-column:4; grid-row:1; }
+  #budget .expense-row > .status-field { grid-column:5; grid-row:1; }
+
+  #budget .installment-row > .field-control:nth-of-type(1) { grid-column:2; grid-row:1; }
+  #budget .installment-row > .field-control:nth-of-type(2) { grid-column:3; grid-row:1; }
+  #budget .installment-row > .field-control:nth-of-type(3) { grid-column:4; grid-row:1; }
+  #budget .installment-row > .field-control:nth-of-type(4) { grid-column:5; grid-row:1; }
+  #budget .installment-row > .due-field { grid-column:6; grid-row:1; }
+  #budget .installment-row > .status-field { grid-column:7; grid-row:1; }
+
+  #budget .expense-row > .field-control,
+  #budget .installment-row > .field-control {
+    min-width:0;
+    max-width:100%;
+    box-sizing:border-box;
+  }
+  #budget .expense-row > .field-control input,
+  #budget .installment-row > .field-control input,
+  #budget .expense-row > .field-control select,
+  #budget .installment-row > .field-control select {
+    width:100%;
+    min-width:0;
+    max-width:100%;
+    box-sizing:border-box;
+  }
+  #budget .due-field .due-controls {
+    display:flex;
+    flex-wrap:wrap;
+    align-items:center;
+    gap:5px;
+    min-width:0;
+    width:100%;
+  }
+  #budget .status-field label {
+    display:block;
+    min-height:18px;
+    line-height:1.25;
+    margin-bottom:4px;
+  }
+}
