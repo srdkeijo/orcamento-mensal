@@ -2347,3 +2347,22 @@ body {
   html { scroll-behavior:auto; }
   *,*::before,*::after { animation-duration:.01ms!important; transition-duration:.01ms!important; }
 }
+
+
+/* Ação de remover em linha própria para evitar sobreposição em telas estreitas */
+@media (max-width:760px) {
+  .income-row,.expense-row,.installment-row { position:relative; }
+  .income-row>.x,.expense-row>.x,.installment-row>.x {
+    grid-column:1/-1;
+    grid-row:auto;
+    justify-self:end;
+    align-self:center;
+    margin:0;
+  }
+}
+@media (max-width:360px) {
+  .income-row>.x,.expense-row>.x,.installment-row>.x {
+    grid-column:1;
+    grid-row:auto;
+  }
+}
