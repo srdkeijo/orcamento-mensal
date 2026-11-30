@@ -315,7 +315,7 @@ input[type="checkbox"] { accent-color: var(--app-green); }
   padding: .75rem 0;
   border-bottom: 1px solid var(--app-line);
 }
-.income-row { grid-template-columns: 1.2fr 1fr .9fr .95fr 1.6rem; }
+.income-row { grid-template-columns: 1.6rem minmax(0, 1.2fr) minmax(0, 1fr) minmax(5.5rem, .9fr) minmax(5.8rem, .95fr); }
 .expense-row { grid-template-columns: 1.6rem minmax(0, 1fr) minmax(5rem, .72fr) minmax(0, 1.45fr) minmax(5.7rem, .72fr); }
 .installment-row { grid-template-columns: 1.6rem minmax(0, 1.08fr) minmax(0, .72fr) minmax(4.5rem, .48fr) minmax(5rem, .54fr) minmax(0, 1.35fr) minmax(5.7rem, .72fr); }
 .field-control { display: flex; min-width: 0; flex-direction: column; gap: .3rem; }
@@ -336,11 +336,11 @@ input[type="checkbox"] { accent-color: var(--app-green); }
 .field-control input[type="number"] { text-align: center; }
 .income-row .x, .expense-row .x, .installment-row .x { grid-column: 1; grid-row: 1; justify-self: center; align-self: center; }
 .income-row > .field-control { grid-row: 1; }
-.income-row > .field-control:nth-of-type(1) { grid-column: 1; }
-.income-row > .field-control:nth-of-type(2) { grid-column: 2; }
-.income-row > .field-control:nth-of-type(3) { grid-column: 3; }
-.income-row > .field-control:nth-of-type(4) { grid-column: 4; }
-.income-row > .x { grid-column: 5; }
+.income-row > .field-control:nth-of-type(1) { grid-column: 2; }
+.income-row > .field-control:nth-of-type(2) { grid-column: 3; }
+.income-row > .field-control:nth-of-type(3) { grid-column: 4; }
+.income-row > .field-control:nth-of-type(4) { grid-column: 5; }
+.income-row > .x { grid-column: 1; }
 .expense-row > .field-control:nth-of-type(1) { grid-column: 2; grid-row: 1; }
 .expense-row > .field-control:nth-of-type(2) { grid-column: 3; grid-row: 1; }
 .expense-row > .due-field { grid-column: 4; grid-row: 1; }
