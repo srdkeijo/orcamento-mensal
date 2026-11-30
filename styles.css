@@ -176,6 +176,20 @@ a { color: var(--app-green); }
 .intro p { margin: 0; color: var(--app-muted); font-size: .875rem; }
 .mobile-menu-label, .mobile-tab-select { display: none; }
 
+/* Grades fluidas: dimensionamento pela largura disponível, não por breakpoints fixos */
+.dashboard-card-grid,
+.budget-card-grid,
+.investment-card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 34rem), 1fr));
+  gap: var(--app-gap);
+  min-width: 0;
+  align-items: stretch;
+}
+.dashboard-card-grid > .card,
+.budget-card-grid > .card,
+.investment-card-grid > .card { width: 100%; min-width: 0; }
+
 /* Bootstrap grid e cartões */
 .grid, .installment-arrears-grid {
   --bs-gutter-x: var(--app-gap);
