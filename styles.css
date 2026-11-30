@@ -2877,3 +2877,29 @@ body {
     grid-column:2;
   }
 }
+
+
+/* Desktop: give budget forms enough horizontal room for every field */
+@media (min-width:761px) and (max-width:1500px) {
+  #budget .grid,
+  #budget .installment-arrears-grid {
+    grid-template-columns:minmax(0,1fr);
+  }
+  #budget .income-row {
+    grid-template-columns:30px minmax(180px,1.35fr) minmax(155px,1.1fr) minmax(135px,.9fr) minmax(145px,.95fr);
+    column-gap:12px;
+  }
+  #budget .installment-row {
+    grid-template-columns:30px minmax(190px,1.2fr) minmax(140px,.85fr) minmax(100px,.6fr) minmax(115px,.65fr) minmax(260px,1.4fr);
+    column-gap:10px;
+  }
+  #budget .due-controls {
+    flex-wrap:nowrap;
+    gap:6px;
+  }
+  #budget .due-status,
+  #budget .overdue-tag {
+    white-space:nowrap;
+    flex-shrink:0;
+  }
+}
