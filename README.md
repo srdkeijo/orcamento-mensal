@@ -1,30 +1,37 @@
 # Orçamento Mensal
 
-Aplicação web estática para controlar receitas, despesas, transporte, aplicações financeiras e valores a receber, baseada na estrutura e nos valores iniciais da planilha **Orçamento Mensal V2.1.xlsx**.
+Aplicação web estática para organizar receitas, despesas, transporte, aplicações financeiras e valores a receber.
 
 ## Funcionalidades
 - Visão geral com renda, despesas, saldo livre, investimento e comprometimento.
-- Indicadores: verde (até 80% comprometido), amarelo (80% a 100%) e vermelho (acima de 100%).
+- Indicadores: verde (abaixo de 80% comprometido), amarelo (80% a 100%) e vermelho (acima de 100%).
 - Receitas, despesas recorrentes e parceladas editáveis.
 - Transporte por dia da semana e horário, com estimativa mensal configurável.
-- Sliders de investimentos com redistribuição proporcional das demais categorias para manter 100%.
+- Percentual mensal de investimento configurável por slider ou entrada manual (por exemplo, digite `8` para definir 8%).
+- Sliders de distribuição dos investimentos com redistribuição proporcional das demais categorias para manter 100%.
+- Tema claro e escuro, com preferência salva no navegador.
+- Exportação de todas as abas em um único documento PDF pela opção **Exportar PDF**.
 - Controle de devedores e valores pendentes.
-- Armazenamento local no navegador (localStorage), sem servidor.
+- Armazenamento local no navegador (`localStorage`), sem servidor.
 
-## Valores iniciais
-Salário R$ 738,00; crédito celular R$ 20,00; Unimerda R$ 178,50; celular parcelado R$ 139,90; transporte R$ 2,00 por viagem nos horários 07:00 e 14:00, de segunda a sexta; quatro semanas por mês. O investimento mensal inicial é 7% da renda. Distribuição: 5% carteiras, 5% ações e 90% reserva de emergência. Carteiras: 80%, 10% e 10%. Saldo livre: 95% carteiras e 5% ações.
+## Valores de demonstração
+Novas instalações começam com dados fictícios e editáveis: renda mensal de R$ 5.000,00; moradia de R$ 1.500,00; alimentação de R$ 700,00; água e energia de R$ 250,00; internet e telefone de R$ 120,00; lazer de R$ 250,00; compra parcelada de R$ 180,00; transporte estimado em R$ 5,00 por trecho, duas vezes ao dia, de segunda a sexta; quatro semanas por mês. O percentual de investimento inicial é 10%. Esses números são apenas exemplos, não recomendações financeiras.
 
 ## Como usar
-Abra `index.html` em um navegador ou acesse o GitHub Pages. Navegue pelas abas e edite os campos diretamente. Na aba Aplicações, ajuste os sliders; os outros percentuais são redistribuídos proporcionalmente. Os dados ficam no navegador atual. Para limpar os dados salvos, remova a chave `orcamento-mensal-v1` do armazenamento local do site.
+Abra `index.html` em um navegador ou acesse o GitHub Pages. Navegue pelas abas e edite os campos diretamente. Na aba **Aplicações**, ajuste o percentual total da renda destinado a investimentos pelo slider ou digitando o número desejado; a distribuição interna continua sendo ajustada pelos sliders abaixo. Os dados ficam salvos somente no navegador atual.
+
+O botão **Exportar PDF** abre a janela de impressão do navegador com todas as abas preparadas no mesmo documento. Selecione **Salvar como PDF** como destino. Por segurança, navegadores não permitem que uma página force o download silencioso de um PDF por meio de `Ctrl + P`; o usuário precisa confirmar o destino e o salvamento.
+
+Para começar novamente com os dados de demonstração, remova as chaves `orcamento-mensal-v1` e `orcamento-mensal-theme` do armazenamento local do site.
 
 ## Publicar via GitHub Pages
 1. Envie os arquivos do projeto para a raiz da branch `main`.
 2. No GitHub, abra **Settings → Pages**.
 3. Em **Build and deployment → Source**, selecione **GitHub Actions**.
 4. O workflow `.github/workflows/pages.yml` publicará o site automaticamente a cada push na branch `main`.
-5. Após a primeira execução bem-sucedida, acesse `https://srdkeijo.github.io/orcamento-mensal/`.
+5. Após a primeira execução bem-sucedida, acesse [https://srdkeijo.github.io/orcamento-mensal/](https://srdkeijo.github.io/orcamento-mensal/).
 
 ## Arquivos
 - `index.html`: aplicação completa (HTML, CSS e JavaScript).
 - `README.md`: documentação.
-- `.github/workflows/pages.yml`: publicação automatizada via GitHub Actions (alternativa).
+- `.github/workflows/pages.yml`: publicação automatizada via GitHub Actions.
