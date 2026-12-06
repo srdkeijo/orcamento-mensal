@@ -1,30 +1,22 @@
 <!doctype html>
 <html lang="pt-BR">
   <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width,initial-scale=1">
-    <meta name="theme-color" content="#111827">
+    <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#111827">
     <title>
       Orçamento Mensal
     </title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
-    <link rel="stylesheet" href="./styles.css?v=20261130-fluid-grid">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous"><link rel="stylesheet" href="./styles.css?v=20261130-fluid-grid">
   </head>
   <body>
     <div class="shell">
       <aside class="side">
         <div class="brand">
-          meu
-          <b>
-            orçamento
-          </b>
+          meu<b>orçamento</b>
         </div>
         <div class="caption">
           PAINEL FINANCEIRO
         </div>
-        <label class="mobile-menu-label" for="mobileTabSelect">
-          Navegar para
-        </label>
+        <label class="mobile-menu-label" for="mobileTabSelect">Navegar para</label>
         <select id="mobileTabSelect" class="form-select mobile-tab-select" aria-label="Selecionar página">
           <option value="overview">
             Visão geral
@@ -43,21 +35,7 @@
           </option>
         </select>
         <nav class="nav">
-          <button class="active" data-tab="overview">
-            ◫ Visão geral
-          </button>
-          <button data-tab="budget">
-            ▤ Orçamento
-          </button>
-          <button data-tab="transport">
-            ⇄ Transporte
-          </button>
-          <button data-tab="investments">
-            ◈ Aplicações
-          </button>
-          <button data-tab="debtors">
-            ◎ Devedores
-          </button>
+          <button class="active" data-tab="overview">◫ Visão geral</button><button data-tab="budget">▤ Orçamento</button><button data-tab="transport">⇄ Transporte</button><button data-tab="investments">◈ Aplicações</button><button data-tab="debtors">◎ Devedores</button>
         </nav>
       </aside>
       <main class="main">
@@ -71,21 +49,7 @@
             </h1>
           </div>
           <div class="top-actions">
-            <button class="btn btn-outline-secondary iconbtn" id="themeToggle" type="button">
-              ☾ Tema escuro
-            </button>
-            <button class="btn btn-success" id="exportPdf" type="button">
-              ⇩ Exportar PDF
-            </button>
-            <button class="btn btn-outline-secondary iconbtn" id="shareData" type="button">
-              ↗ Compartilhar
-            </button>
-            <button class="btn btn-outline-secondary iconbtn" id="clearData" type="button">
-              Apagar dados
-            </button>
-            <span class="tag">
-              ● Dados locais
-            </span>
+            <button class="btn btn-outline-secondary iconbtn" id="themeToggle" type="button">☾ Tema escuro</button><button class="btn btn-success" id="exportPdf" type="button">⇩ Exportar PDF</button><button class="btn btn-outline-secondary iconbtn" id="shareData" type="button">↗ Compartilhar</button><button class="btn btn-outline-secondary iconbtn" id="clearData" type="button">Apagar dados</button><span class="tag">● Dados locais</span>
           </div>
         </header>
         <section id="overview" class="page active">
@@ -99,12 +63,9 @@
               </p>
             </div>
             <div>
-              <span class="month" id="month">
-              </span>
+              <span class="month" id="month"></span>
               <div class="currency-switch" style="margin-top:14px">
-                <label class="sr-only" for="currencySelect">
-                  Moeda
-                </label>
+                <label class="sr-only" for="currencySelect">Moeda</label>
                 <select id="currencySelect" class="form-select" data-currency aria-label="Selecionar moeda">
                   <option value="BRL">
                     R$ — Real brasileiro (BRL)
@@ -156,71 +117,28 @@
             </div>
           </div>
           <div class="status good" id="status">
-            <i>
-            </i>
+            <i></i>
             <div>
-              <strong>
-                Dentro do orçamento
-              </strong>
-              <small>
-                Suas despesas estão dentro do limite da renda.
-              </small>
+              <strong>Dentro do orçamento</strong><small>Suas despesas estão dentro do limite da renda.</small>
             </div>
-            <em id="ratio">
-              0% comprometido
-            </em>
+            <em id="ratio">0% comprometido</em>
           </div>
           <div class="metrics">
             <div class="card metric">
-              <span>
-                Renda mensal
-              </span>
-              <strong id="incomeMetric">
-                R$ 0,00
-              </strong>
-              <small>
-                Receita considerada
-              </small>
+              <span>Renda mensal</span><strong id="incomeMetric">R$ 0,00</strong><small>Receita considerada</small>
             </div>
             <div class="card metric">
-              <span>
-                Total de despesas
-              </span>
-              <strong id="expenseMetric">
-                R$ 0,00
-              </strong>
-              <small>
-                Recorrentes + parceladas
-              </small>
+              <span>Total de despesas</span><strong id="expenseMetric">R$ 0,00</strong><small>Recorrentes + parceladas</small>
             </div>
             <div class="card metric">
-              <span>
-                Saldo livre
-              </span>
-              <strong id="balanceMetric">
-                R$ 0,00
-              </strong>
-              <small>
-                Após despesas e aplicações
-              </small>
+              <span>Saldo livre</span><strong id="balanceMetric">R$ 0,00</strong><small>Após despesas e aplicações</small>
             </div>
             <div class="card metric">
-              <span>
-                Investimento mensal
-              </span>
-              <strong id="investMetric">
-                R$ 0,00
-              </strong>
-              <small id="investRateLabel">
-                10% da renda
-              </small>
+              <span>Investimento mensal</span><strong id="investMetric">R$ 0,00</strong><small id="investRateLabel">10% da renda</small>
               <div class="compact-rate">
                 <input id="investmentRateSlider" class="form-range" type="range" min="0" max="100" step="0.5" value="10">
                 <div class="rate-number">
-                  <input id="investmentRateInput" type="number" min="0" max="100" step="0.1" value="10" aria-label="Percentual de investimento">
-                  <span>
-                    %
-                  </span>
+                  <input id="investmentRateInput" type="number" min="0" max="100" step="0.1" value="10" aria-label="Percentual de investimento"><span>%</span>
                 </div>
               </div>
             </div>
@@ -245,32 +163,16 @@
               </p>
               <div class="summary">
                 <div>
-                  <span>
-                    Renda mensal
-                  </span>
-                  <b id="sumIncome">
-                  </b>
+                  <span>Renda mensal</span><b id="sumIncome"></b>
                 </div>
                 <div>
-                  <span>
-                    Despesas totais
-                  </span>
-                  <b id="sumExpense">
-                  </b>
+                  <span>Despesas totais</span><b id="sumExpense"></b>
                 </div>
                 <div>
-                  <span>
-                    Investimento
-                  </span>
-                  <b id="sumInvest">
-                  </b>
+                  <span>Investimento</span><b id="sumInvest"></b>
                 </div>
                 <div>
-                  <strong>
-                    Saldo livre
-                  </strong>
-                  <b id="sumBalance">
-                  </b>
+                  <strong>Saldo livre</strong><b id="sumBalance"></b>
                 </div>
               </div>
             </article>
@@ -290,56 +192,42 @@
           <div class="budget-card-grid">
             <article class="card">
               <h3>
-                Receitas
-                <span class="pill" id="incomeTotal">
-                </span>
+                Receitas<span class="pill" id="incomeTotal"></span>
               </h3>
               <p class="hint">
                 Entradas mensais
               </p>
               <div class="rows" id="incomeRows">
               </div>
-              <button class="btn btn-link add" id="addIncome">
-                ＋ Adicionar receita
-              </button>
+              <button class="btn btn-link add" id="addIncome">＋ Adicionar receita</button>
             </article>
             <article class="card">
               <h3>
-                Despesas recorrentes
-                <span class="pill" id="expenseTotal">
-                </span>
+                Despesas recorrentes<span class="pill" id="expenseTotal"></span>
               </h3>
               <p class="hint">
                 Gastos fixos e estimativas
               </p>
               <div class="rows" id="expenseRows">
               </div>
-              <button class="add" id="addExpense">
-                ＋ Adicionar despesa
-              </button>
+              <button class="add" id="addExpense">＋ Adicionar despesa</button>
             </article>
           </div>
           <div class="installment-arrears-grid row g-3">
             <article class="card col-12 col-xl-8">
               <h3>
-                Despesas parceladas
-                <span class="pill" id="installmentTotal">
-                </span>
+                Despesas parceladas<span class="pill" id="installmentTotal"></span>
               </h3>
               <p class="hint">
                 Parcelas consideradas no fechamento mensal
               </p>
               <div class="rows" id="installmentRows">
               </div>
-              <button class="add" id="addInstallment">
-                ＋ Adicionar parcela
-              </button>
+              <button class="add" id="addInstallment">＋ Adicionar parcela</button>
             </article>
             <article class="card col-12 col-xl-4">
               <h3>
-                Atrasos
-                <span class="pill" id="arrearsTotal">
-                </span>
+                Atrasos<span class="pill" id="arrearsTotal"></span>
               </h3>
               <p class="hint">
                 Despesas de meses anteriores que não foram marcadas como pagas
@@ -373,19 +261,13 @@
           </div>
           <div class="allocation">
             <div>
-              Total de despesas
-              <b id="closingExpenses">
-              </b>
+              Total de despesas<b id="closingExpenses"></b>
             </div>
             <div>
-              Saldo livre
-              <b id="closingBalance">
-              </b>
+              Saldo livre<b id="closingBalance"></b>
             </div>
             <div>
-              Comprometimento
-              <b id="closingRatio">
-              </b>
+              Comprometimento<b id="closingRatio"></b>
             </div>
           </div>
         </section>
@@ -399,10 +281,7 @@
                 Valores de segunda a sexta por horário.
               </p>
             </div>
-            <label class="month">
-              Semanas/mês
-              <input id="weeks" class="form-control" type="number" min="1" max="6" style="width:42px;border:0">
-            </label>
+            <label class="month">Semanas/mês<input id="weeks" class="form-control" type="number" min="1" max="6" style="width:42px;border:0"></label>
           </div>
           <article class="card">
             <h3>
@@ -441,27 +320,17 @@
                 </tbody>
               </table>
             </div>
-            <button class="add" id="addTime">
-              ＋ Adicionar horário
-            </button>
+            <button class="add" id="addTime">＋ Adicionar horário</button>
           </article>
           <div class="totals">
             <div>
-              <span>
-                Total semanal
-              </span>
-              <b id="weekly">
-              </b>
+              <span>Total semanal</span><b id="weekly"></b>
             </div>
             <div>
               ×
             </div>
             <div>
-              <span>
-                Estimativa mensal
-              </span>
-              <b id="monthly">
-              </b>
+              <span>Estimativa mensal</span><b id="monthly"></b>
             </div>
           </div>
         </section>
@@ -476,20 +345,9 @@
               </p>
             </div>
             <div class="available-panel">
-              <span class="month">
-                Disponível
-                <b id="available">
-                </b>
-              </span>
+              <span class="month">Disponível<b id="available"></b></span>
               <div class="available-rate">
-                <label for="investmentRateSliderApps">
-                  Investir da renda
-                </label>
-                <input id="investmentRateSliderApps" class="form-range" type="range" min="0" max="100" step="0.5" value="10">
-                <input id="investmentRateInputApps" type="number" min="0" max="100" step="0.1" value="10" aria-label="Percentual de investimento nas aplicações">
-                <span>
-                  %
-                </span>
+                <label for="investmentRateSliderApps">Investir da renda</label><input id="investmentRateSliderApps" class="form-range" type="range" min="0" max="100" step="0.5" value="10"><input id="investmentRateInputApps" type="number" min="0" max="100" step="0.1" value="10" aria-label="Percentual de investimento nas aplicações"><span>%</span>
               </div>
             </div>
           </div>
@@ -504,19 +362,13 @@
             </div>
             <div class="allocation">
               <div>
-                Total distribuído
-                <b id="allocated">
-                </b>
+                Total distribuído<b id="allocated"></b>
               </div>
               <div>
-                Percentual alocado
-                <b id="percent">
-                </b>
+                Percentual alocado<b id="percent"></b>
               </div>
               <div>
-                Diferença
-                <b id="difference">
-                </b>
+                Diferença<b id="difference"></b>
               </div>
             </div>
             <div class="note" id="allocationError" hidden>
@@ -532,19 +384,13 @@
               </p>
               <div id="walletSliders">
               </div>
-              <button class="add" id="addWallet">
-                ＋ Adicionar carteira
-              </button>
+              <button class="add" id="addWallet">＋ Adicionar carteira</button>
               <div class="allocation">
                 <div>
-                  Total
-                  <b id="walletPercent">
-                  </b>
+                  Total<b id="walletPercent"></b>
                 </div>
                 <div>
-                  Valor
-                  <b id="walletTotal">
-                  </b>
+                  Valor<b id="walletTotal"></b>
                 </div>
               </div>
             </article>
@@ -559,14 +405,10 @@
               </div>
               <div class="allocation">
                 <div>
-                  Total
-                  <b id="freePercent">
-                  </b>
+                  Total<b id="freePercent"></b>
                 </div>
                 <div>
-                  Valor distribuído
-                  <b id="freeTotal">
-                  </b>
+                  Valor distribuído<b id="freeTotal"></b>
                 </div>
               </div>
             </article>
@@ -582,9 +424,7 @@
                 Registre valores emprestados e acompanhe o que falta receber.
               </p>
             </div>
-            <button class="btn" id="addDebtor">
-              ＋ Devedor
-            </button>
+            <button class="btn" id="addDebtor">＋ Devedor</button>
           </div>
           <article class="card">
             <h3>
@@ -622,19 +462,13 @@
             </div>
             <div class="allocation">
               <div>
-                Total emprestado
-                <b id="lent">
-                </b>
+                Total emprestado<b id="lent"></b>
               </div>
               <div>
-                Total recebido
-                <b id="paid">
-                </b>
+                Total recebido<b id="paid"></b>
               </div>
               <div>
-                Saldo a receber
-                <b id="remaining">
-                </b>
+                Saldo a receber<b id="remaining"></b>
               </div>
             </div>
           </article>
@@ -644,7 +478,6 @@
         </footer>
       </main>
     </div>
-    <script src="./app.js" defer>
-    </script>
+    <script src="./app.js" defer></script>
   </body>
 </html>
